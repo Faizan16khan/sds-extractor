@@ -1,0 +1,13 @@
+file,product_name,cas_number,signal_word,un_number,melting_point_c,ph,input_tokens,output_tokens,seconds,error
+calcium_hydroxide_spectrum_chemical.pdf,"CALCIUM HYDROXIDE, POWDER, REAGENT, ACS",1305-62-0,Danger,,,,19074,84,2.4,
+hydrochloric_acid_lab_alley.pdf,Hydrochloric Acid 31% Solution,7647-01-0,Danger,1789,-35,1,23806,299,3.3,
+lithium_carbonate_fisher_scientific.pdf,Lithium Carbonate,554-13-2,Warning,,618,,19605,63,1.0,
+lithium_chloride_sigma_aldrich.pdf,Lithium chloride solution,7447-41-8,Warning,,,6,23071,64,5.2,
+lithium_hydroxide_monohydrate_fisher_scientific.pdf,Lithium hydroxide monohydrate,1310-66-3,Danger,2680,462,13,22333,70,2.4,
+lithium_sulfate_spectrum_chemical.pdf,"LITHIUM SULFATE, ANHYDROUS, REAGENT",10377-48-7,Warning,,845,,28380,81,1.0,
+magnesium_chloride_sigma_aldrich.pdf,Magnesium chloride,7786-30-3,None,,714,,16851,61,1.9,
+potassium_chloride_lab_alley.pdf,Potassium Chloride Lab Grade,7447-40-7,None,,770,6,22981,67,1.3,
+sodium_carbonate_lab_alley.pdf,"Sodium Carbonate, Anhydrous",497-19-8,Warning,,851,12,23708,70,1.2,
+sodium_chloride_carl_roth.pdf,"Sodium chloride >99,8 %, with anti-caking agent",7647-14-5,None,,801,5,28255,75,2.8,
+sodium_hydroxide_lab_chem.pdf,Sodium Hydroxide,1310-73-2,Danger,1823,318,14,24595,66,2.3,
+sulfuric_acid_carl_roth.pdf,"Sulphuric acid ROTI®Volum 0,25 mol/l – 0,5 N, volumetric standard solution",7664-93-9,Danger,2796,,1,49157,97,3.9,
